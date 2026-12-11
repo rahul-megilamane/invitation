@@ -58,7 +58,7 @@ function TempleDoor({ onContinue }) {
             <h1>Wedding Celebration</h1>
             <div className="final-of">— of —</div>
             <div className="final-couple">Rahul Megilamane<br/><i>&</i><br/>Vaishnavi Kulkarni</div>
-            <div className="final-date">20 DECEMBER 2026 · KOCHI</div>
+            <div className="final-date">12 February 2027 · BENGALURU</div>
           </div>
           <button className="final-tap-open" onClick={onContinue}>♧　Tap to Open</button>
           <button className="final-replay" onClick={replay} aria-label="Replay door opening">↻</button>
@@ -110,7 +110,7 @@ function InvitationPages() {
     const timer = window.setInterval(() => setNow(Date.now()), 1000);
     return () => window.clearInterval(timer);
   }, []);
-  const wedding = new Date('2026-12-20T11:00:00+05:30');
+  const wedding = new Date('2027-02-12T10:45:00+05:30');
   const diff = Math.max(0, wedding.getTime() - now);
   const days = Math.floor(diff / 86400000);
   const hours = Math.floor((diff % 86400000) / 3600000);
@@ -122,8 +122,8 @@ function InvitationPages() {
   };
   return <main className="invitation" id="invitation">
     <div className="floating-controls">
-      <button className="sound-control" aria-label="Sound control" title="Sound coming soon">♫</button>
-      <button className="menu-control" onClick={() => setMenuOpen(v => !v)} aria-label="Open invitation menu">☰</button>
+      {/* <button className="sound-control" aria-label="Sound control" title="Sound coming soon">♫</button> */}
+      {/* <button className="menu-control" onClick={() => setMenuOpen(v => !v)} aria-label="Open invitation menu">☰</button> */}
       {menuOpen && <nav className="section-menu">
         {[['blessing','Blessing'],['story','Our Story'],['families','Our Families'],['wedding','The Wedding'],['venue','Venue'],['thanks','Thank You']].map(([id,label]) => <button key={id} onClick={() => scrollTo(id)}>{label}</button>)}
       </nav>}
@@ -160,32 +160,33 @@ function InvitationPages() {
       <div className="wave-divider">⌁　❧　⌁</div>
       <h2>Our Families</h2><Ornament />
       <div className="family-cards">
-        <article className="family-card"><div className="card-flower">♧</div><h3>Groom's Family</h3><Ornament>•</Ornament><p>Mr. Ravi Raghavendra<br/>&amp; Mrs. Lakshmi Megilamane</p><small>Chennai Home<br/>Chennai, Tamil Nadu</small></article>
-        <article className="family-card"><div className="card-flower">♧</div><h3>Bride's Family</h3><Ornament>•</Ornament><p>Mr. Kalanithi Kulkarni<br/>&amp; Mrs. Vaishnavi Kulkarni</p><small>Kulkarni's Bunglow<br/>Chennai, Tamil Nadu</small></article>
+        <article className="family-card"><div className="card-flower">♧</div><h3>Groom's Family</h3><Ornament>•</Ornament><p>Mr. M Manjunatha<br/>&amp; Mrs. Girija Manjunatha</p><small>Ballari, Karnataka</small></article>
+        <article className="family-card"><div className="card-flower">♧</div><h3>Bride's Family</h3><Ornament>•</Ornament><p>Mr. Suresh Kulkarni<br/>&amp; Mrs. Meera Rao</p><small>Dharwad, Karnataka</small></article>
       </div>
       <div className="happiness">Sharing Our Happiness</div>
-      <p className="family-kicker">GROOM'S SIBLINGS</p><p className="family-name">Vaishnavi Megilamane</p>
+      
       <Ornament />
       <p className="family-kicker">WITH THE BLESSINGS OF</p><p className="family-name">Our Family &amp; Well-wishers</p>
+      
     </section>
     <section className="invite-section wedding-section" id="wedding">
       <TempleLandscape small />
       <div className="wave-divider">⌁　❧　⌁</div>
       <h2><small>The</small>Wedding</h2><Ornament />
-      <div className="event-detail"><span className="detail-icon">▦</span><div><b>Sunday,</b><br/>20 December 2026</div></div>
-      <div className="event-detail"><span className="detail-icon">◷</span><div><b>Thalikettu</b><br/>11:00 AM – 2:00 PM</div></div>
+      <div className="event-detail"><span className="detail-icon">▦</span><div><b>Friday,</b><br/>12 February 2027</div></div>
+      <div className="event-detail"><span className="detail-icon">◷</span><div><b>Muhurtha</b><br/>10:45 AM – 11:15 AM</div></div>
       <Ornament />
       <div className="countdown"><h3>COUNTDOWN TO THE WEDDING</h3><div className="count-grid">{[[days,'Days'],[hours,'Hours'],[minutes,'Minutes'],[seconds,'Seconds']].map(([n,l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}</div></div>
-      <a className="calendar-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rahul%20%26%20Vaishnavi%20Wedding&dates=20261220T053000Z/20261220T083000Z&details=Thalikettu%20ceremony" target="_blank" rel="noreferrer">▦　Add to Google Calendar</a>
-      <a className="calendar-link" href="data:text/calendar;charset=utf-8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20261220T053000Z%0ADTEND:20261220T083000Z%0ASUMMARY:Rahul%20%26%20Vaishnavi%20Wedding%0ADESCRIPTION:Thalikettu%20ceremony%0AEND:VEVENT%0AEND:VCALENDAR" download="rahul-vaishnavi-wedding.ics">▦　Add to Apple Calendar</a>
+      <a className="calendar-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rahul%20%26%20Vaishnavi%20Wedding&dates=20270212T051500Z/20270212T083000Z&details=Muhurtha%20ceremony" target="_blank" rel="noreferrer">▦　Add to Google Calendar</a>
+      <a className="calendar-link" href="data:text/calendar;charset=utf-8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20270212T051500Z%0ADTEND:20270212T083000Z%0ASUMMARY:Rahul%20%26%20Vaishnavi%20Wedding%0ADESCRIPTION:Muhurtha%20ceremony%0AEND:VEVENT%0AEND:VCALENDAR" download="rahul-vaishnavi-wedding.ics">▦　Add to Apple Calendar</a>
     </section>
     <section className="invite-section venue-section" id="venue">
       <h2>♧<br/>Venue</h2><Ornament />
       <div className="venue-art"><TempleLandscape /></div>
-      <p className="venue-name">Grand Hyatt Kochi Bolgatty</p>
-      <p className="venue-address">Mulavukad, Kochi, Ernakulam,<br/>Kerala 682504</p>
+      <p className="venue-name">RIVI by Nityotsava</p>
+      <p className="venue-address">Yelahanka, Bengaluru,<br/>Karnataka 560119</p>
       <Ornament />
-      <a className="directions-link" href="https://www.google.com/maps/search/?api=1&query=Grand+Hyatt+Kochi+Bolgatty" target="_blank" rel="noreferrer">➤　Get Directions</a>
+      <a className="directions-link" href="https://maps.app.goo.gl/HyghLxurJ3omhi3A9" target="_blank" rel="noreferrer">➤　Get Directions</a>
       <div className="waterline">♧　　♧　　♧</div>
       <p className="venue-note">With blessings and warm wishes<br/>as we begin this new chapter together.</p>
     </section>
