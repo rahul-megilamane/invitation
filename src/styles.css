@@ -127,7 +127,7 @@ button{font:inherit;cursor:pointer}
 .count-grid div{padding:13px 3px 10px;border:1px solid #e4c3b4;border-radius:15px;background:#f8e7df}
 .count-grid b{display:block;font-family:Georgia,serif;font-size:26px}
 .count-grid span{display:block;font-size:12px;margin-top:4px}
-.calendar-link{display:block;text-decoration:none;color:#73473a;border:1px solid #b98b72;border-radius:35px;padding:13px 10px;margin:12px auto;max-width:340px;font-family:Georgia,serif;font-size:16px}
+.calendar-link{display:block;text-decoration:none;color:#fff0d4;background:#741b25;border:1px solid #e1b875;border-radius:35px;padding:13px 10px;margin:12px auto;max-width:340px;font-family:Georgia,serif;font-size:16px}
 .venue-section h2{font-size:60px}
 .venue-art{border:2px solid #c39a7d;border-radius:38% 38% 12px 12px;padding:10px;margin:25px auto 22px;max-width:370px}
 .venue-art .temple-landscape{margin:0;height:145px}
@@ -252,7 +252,7 @@ button{font:inherit;cursor:pointer}
   line-height:1.1;color:#62231f;margin:8px 0 16px;
 }
 .final-couple i{font-family:'Playfair Display',serif;font-size:18px}
-.final-date{font-size:10px;letter-spacing:.19em;color:#815b3a;margin-top:18px}
+.final-date{font-size:14px;letter-spacing:.19em;color:#723908;margin-top:18px;font-weight: bold;}
 .final-tap-open{
   position:absolute;left:50%;bottom:7%;transform:translateX(-50%);
   z-index:5;border:1px solid #e1b875;border-radius:40px;
