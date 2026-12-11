@@ -31,8 +31,8 @@ function TempleDoor({ onContinue }) {
       <video
         ref={videoRef}
         className="door-video"
-        src="/assets/wedding-door-opening.mp4"
-        poster="/assets/wedding-door-final-frame.jpg"
+        src={`${import.meta.env.BASE_URL}assets/wedding-door-opening.mp4`}
+        poster={`${import.meta.env.BASE_URL}assets/wedding-door-final-frame.jpg`}
         muted
         playsInline
         preload="auto"
@@ -45,7 +45,7 @@ function TempleDoor({ onContinue }) {
       />
       {videoError && !ended && (
         <div className="video-fallback">
-          <img src="/assets/wedding-door-final-frame.jpg" alt="The temple doors open to a Hampi-inspired invitation" />
+          <img src={`${import.meta.env.BASE_URL}assets/wedding-door-final-frame.jpg`} alt="The temple doors open to a Hampi-inspired invitation" />
           <button onClick={() => setEnded(true)}>Continue</button>
           <button className="video-retry" onClick={replay}>Play opening again</button>
         </div>
